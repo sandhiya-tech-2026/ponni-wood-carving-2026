@@ -25,6 +25,7 @@ import {
   WhatsAppFAB,
   Lightbox,
 } from "@/components/site/atoms";
+import { Chatbot } from "@/components/site/Chatbot";
 import { EnquiryForm } from "@/components/site/EnquiryForm";
 import { MapPin, Phone, PenTool } from "lucide-react";
 
@@ -144,6 +145,7 @@ function Index() {
       <Navbar />
       <CursorGlow />
       <WhatsAppFAB />
+      <Chatbot />
       <Lightbox
         src={lightbox?.src ?? null}
         caption={lightbox?.caption}
